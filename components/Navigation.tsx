@@ -16,13 +16,13 @@ const Navigation: React.FC = () => {
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b border-white/10 ${isScrolled
-          ? 'bg-[#0C2F69] backdrop-blur-md shadow-sm py-3'
-          : 'bg-[#0C2F69] backdrop-blur-sm py-5'
+        ? 'bg-[#0C2F69] backdrop-blur-md shadow-sm py-3'
+        : 'bg-[#0C2F69] backdrop-blur-sm py-5'
         }`}
     >
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
         <div className="flex items-center gap-2">
-          <img src="/mvax8billlogos.png" alt="Minerva x 8billionideas" className="h-10 object-contain" />
+          <img src="public/mvax8billlogos.png" alt="Minerva x 8billionideas" className="h-10 object-contain" />
         </div>
 
         {/* Desktop Links */}

@@ -8,22 +8,22 @@ const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-1 gap-10 mb-20 border-b border-white/10 pb-16">
           {/* Brand Column */}
           <div className="space-y-6 flex flex-col items-center md:items-start text-center md:text-left">
-             <div className="mb-4">
-               <img 
-                 src="/mvax8billlogos.png" 
-                 alt="Minerva x 8billionideas Logo" 
-                 className="h-10 w-auto object-contain"
-               />
-               <span className="hidden text-2xl font-bold">8billionideas</span>
-             </div>
-             
-             <p className="text-slate-400 text-sm leading-relaxed max-w-sm">
-               Giving every student on the planet the skills and belief to change the world
-             </p>
-             <div className="space-y-3 text-sm text-slate-300">
-               <a href="mailto:hello@8billionideas.com" className="block hover:text-white transition-colors">hello@8billionideas.com</a>
-               <a href="tel:02077540398" className="block hover:text-white transition-colors">020 7754 0398</a>
-             </div>
+            <div className="mb-4">
+              <img
+                src="public/mvax8billlogos.png"
+                alt="Minerva x 8billionideas Logo"
+                className="h-10 w-auto object-contain"
+              />
+              <span className="hidden text-2xl font-bold">8billionideas</span>
+            </div>
+
+            <p className="text-slate-400 text-sm leading-relaxed max-w-sm">
+              8billionideas' mission is to give every student on the planet the skills and belief to change the world
+            </p>
+            <div className="space-y-3 text-sm text-slate-300">
+              <a href="mailto:hello@8billionideas.com" className="block hover:text-white transition-colors">hello@8billionideas.com</a>
+              <a href="tel:02077540398" className="block hover:text-white transition-colors">020 7754 0398</a>
+            </div>
           </div>
         </div>
       </div>
