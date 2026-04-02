@@ -1,0 +1,107 @@
+import React from 'react';
+import { Check, ArrowRight, Sparkles } from 'lucide-react';
+
+const Pricing: React.FC = () => {
+  return (
+    <section id="pricing" className="py-24 bg-slate-50">
+      <div className="max-w-7xl mx-auto px-6">
+        
+        <div className="text-center mb-16">
+          <div className="inline-flex items-center gap-2 px-3 py-1 bg-indigo-100 text-indigo-700 rounded-full text-xs font-bold uppercase tracking-wider mb-4">
+            <Sparkles size={12} /> Simple Pricing
+          </div>
+          <h2 className="font-serif text-5xl md:text-6xl text-slate-900 font-bold mb-6">Invest in their future</h2>
+          <p className="text-slate-600 text-xl max-w-2xl mx-auto">
+            One simple price for a full year of transformative learning experiences.
+          </p>
+        </div>
+
+        <div className="grid lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
+          
+          {/* Standard Plan */}
+          <div className="bg-white p-10 rounded-[2.5rem] shadow-sm border border-slate-100 flex flex-col">
+            <div className="mb-2 text-sm font-bold text-slate-500 uppercase tracking-wide">Full Price</div>
+            <div className="flex items-baseline gap-2 mb-8">
+               <span className="text-5xl font-serif font-bold text-slate-900">£1,000</span>
+               <span className="text-slate-500 font-medium">/year</span>
+            </div>
+            
+            <p className="text-slate-600 mb-8 leading-relaxed">
+              Complete access to all six programmes for one academic year.
+            </p>
+
+            <ul className="space-y-4 mb-4 flex-1">
+              {[
+                "6 complete skill-building programmes",
+                "Weekly mentor check-ins",
+                "Practical projects & challenges",
+                "BigBlueButton online sessions"
+              ].map((item, i) => (
+                <li key={i} className="flex items-start gap-3 text-slate-700">
+                  <div className="mt-1 w-5 h-5 rounded-full bg-green-100 text-green-600 flex items-center justify-center shrink-0">
+                    <Check size={12} strokeWidth={4} />
+                  </div>
+                  <span className="font-medium text-sm">{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Minerva Student Plan */}
+          <div className="bg-[#0d2f69] p-10 rounded-[2.5rem] shadow-2xl shadow-blue-900/20 flex flex-col relative overflow-hidden text-white">
+            <div className="absolute top-0 right-0 bg-blue-500/20 w-64 h-64 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+            
+            <div className="flex justify-between items-start mb-2">
+               <div className="text-sm font-bold text-blue-100 uppercase tracking-wide">Special Offer</div>
+               <div className="px-3 py-1 bg-white/10 rounded-full text-xs font-bold flex items-center gap-1 border border-white/20">
+                  <span className="font-serif">Minerva Students</span>
+               </div>
+            </div>
+
+            <div className="flex items-baseline gap-2 mb-2">
+               <span className="text-6xl font-serif font-bold">£500</span>
+               <span className="text-blue-200 font-medium">/year</span>
+            </div>
+            
+            <div className="mb-8">
+               <span className="inline-block bg-rose-500 text-white text-xs font-bold px-2 py-1 rounded">50% OFF</span>
+            </div>
+            
+            <p className="text-blue-100 mb-8 leading-relaxed">
+              Exclusive half-price offer for all Minerva Virtual Academy students.
+            </p>
+
+            <ul className="space-y-4 mb-10 flex-1 relative z-10">
+              {[
+                "6 complete skill-building programmes",
+                "Weekly mentor check-ins",
+                "Practical projects & challenges",
+                "BigBlueButton online sessions"
+              ].map((item, i) => (
+                <li key={i} className="flex items-start gap-3">
+                  <div className="mt-1 w-5 h-5 rounded-full bg-white/20 text-white flex items-center justify-center shrink-0">
+                    <Check size={12} strokeWidth={4} />
+                  </div>
+                  <span className="font-medium text-sm text-blue-50">{item}</span>
+                </li>
+              ))}
+            </ul>
+
+            <a 
+              href="https://8billionideas.typeform.com/to/l8AmmTBr"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full py-4 bg-white text-[#0d2f69] font-bold rounded-full hover:bg-slate-100 transition-colors flex items-center justify-center gap-2 group relative z-10"
+            >
+              Get Started Now
+              <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Pricing;
