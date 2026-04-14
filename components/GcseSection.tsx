@@ -24,7 +24,7 @@ const GcseSection: React.FC = () => {
             </h2>
 
             <p className="text-xl text-slate-300 font-medium leading-relaxed">
-              Minerva students will be among the first globally to access the new International GCSE Global Skills Projects. A brand new GCSE that is designed to ensure that strong academic foundations are complemented by the real-world skills students increasingly need to thrive.
+              MVA students will be among the first globally to access the new International GCSE Global Skills Projects. A brand new GCSE that is designed to ensure that strong academic foundations are complemented by the real-world skills students increasingly need to thrive.
             </p>
           </div>
 
@@ -39,7 +39,7 @@ const GcseSection: React.FC = () => {
                   <Globe size={24} />
                 </div>
                 <h4 className="text-xl font-bold mb-3">First Global Partner</h4>
-                <p className="text-slate-400">Minerva is the first Global Virtual School Partner to deliver this pioneering GCSE.</p>
+                <p className="text-slate-400">MVA is the first Global Virtual School Partner to deliver this pioneering International GCSE.</p>
               </motion.div>
 
               <motion.div
@@ -50,7 +50,7 @@ const GcseSection: React.FC = () => {
                   <BookOpen size={24} />
                 </div>
                 <h4 className="text-xl font-bold mb-3">No Exams</h4>
-                <p className="text-slate-400">The first non-examed based GCSE, assessed entirely through structured, real-world projects.</p>
+                <p className="text-slate-400">The first non-examed based International GCSE, assessed entirely through structured, real-world projects.</p>
               </motion.div>
 
               <motion.div

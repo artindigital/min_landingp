@@ -10,7 +10,7 @@ const VideoSection: React.FC = () => {
           <iframe
             width="100%"
             height="100%"
-            src="https://www.youtube.com/embed/YOUR_VIDEO_ID"
+            src="https://www.youtube.com/embed/tRugaViQccA?si=r9J_w5xSM7Hol2fs"
             title="YouTube video player"
             frameBorder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -19,7 +19,7 @@ const VideoSection: React.FC = () => {
           ></iframe>
         </div>
         <p className="mt-6 text-center text-slate-600 font-medium text-lg">
-          Through this partnership, Minerva positions its students at the forefront of an evolving educational landscape – one that recognises not only what students know, but how effectively they apply that knowledge in complex, real-world contexts.
+          Through this partnership, MVA positions its students at the forefront of an evolving educational landscape – one that recognises not only what students know, but how effectively they apply that knowledge in complex, real-world contexts.
         </p>
       </div>
     </section>

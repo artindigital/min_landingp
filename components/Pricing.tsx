@@ -5,7 +5,7 @@ const Pricing: React.FC = () => {
   return (
     <section id="pricing" className="py-24 bg-slate-50">
       <div className="max-w-7xl mx-auto px-6">
-        
+
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 bg-indigo-100 text-indigo-700 rounded-full text-xs font-bold uppercase tracking-wider mb-4">
             <Sparkles size={12} /> Simple Pricing
@@ -17,15 +17,15 @@ const Pricing: React.FC = () => {
         </div>
 
         <div className="grid lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
-          
+
           {/* Standard Plan */}
           <div className="bg-white p-10 rounded-[2.5rem] shadow-sm border border-slate-100 flex flex-col">
             <div className="mb-2 text-sm font-bold text-slate-500 uppercase tracking-wide">Full Price</div>
             <div className="flex items-baseline gap-2 mb-8">
-               <span className="text-5xl font-serif font-bold text-slate-900">£1,000</span>
-               <span className="text-slate-500 font-medium">/year</span>
+              <span className="text-5xl font-serif font-bold text-slate-900">£1,000</span>
+              <span className="text-slate-500 font-medium">/year</span>
             </div>
-            
+
             <p className="text-slate-600 mb-8 leading-relaxed">
               Complete access to all six programmes for one academic year.
             </p>
@@ -50,25 +50,33 @@ const Pricing: React.FC = () => {
           {/* Minerva Student Plan */}
           <div className="bg-[#0d2f69] p-10 rounded-[2.5rem] shadow-2xl shadow-blue-900/20 flex flex-col relative overflow-hidden text-white">
             <div className="absolute top-0 right-0 bg-blue-500/20 w-64 h-64 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
-            
+
             <div className="flex justify-between items-start mb-2">
-               <div className="text-sm font-bold text-blue-100 uppercase tracking-wide">Special Offer</div>
-               <div className="px-3 py-1 bg-white/10 rounded-full text-xs font-bold flex items-center gap-1 border border-white/20">
-                  <span className="font-serif">Minerva Students</span>
-               </div>
+              <div className="text-sm font-bold text-blue-100 uppercase tracking-wide">Special Offer</div>
+              <div className="px-3 py-1 bg-white/10 rounded-full text-xs font-bold flex items-center gap-1 border border-white/20">
+                <span className="font-serif">MVA Students</span>
+              </div>
             </div>
 
-            <div className="flex items-baseline gap-2 mb-2">
-               <span className="text-6xl font-serif font-bold">£500</span>
-               <span className="text-blue-200 font-medium">/year</span>
+            <div className="flex flex-col gap-1 mb-2">
+              <div className="flex items-baseline gap-2">
+                <span className="text-4xl md:text-5xl font-serif font-bold">£495 / $670</span>
+                <span className="text-blue-200 font-medium">/year</span>
+              </div>
             </div>
-            
-            <div className="mb-8">
-               <span className="inline-block bg-rose-500 text-white text-xs font-bold px-2 py-1 rounded">50% OFF</span>
+
+            <div className="mb-6 flex flex-wrap gap-2">
+              <span className="inline-block bg-rose-500 text-white text-xs font-bold px-2 py-1 rounded">50% OFF</span>
+              <span className="inline-block bg-blue-500/30 border border-blue-400/30 text-white text-xs font-bold px-2 py-1 rounded">Phased payment plan available</span>
             </div>
-            
-            <p className="text-blue-100 mb-8 leading-relaxed">
-              Exclusive half-price offer for all Minerva Virtual Academy students.
+
+            <div className="text-blue-100 mb-6 leading-relaxed text-sm bg-white/10 p-4 rounded-xl border border-white/10">
+              <span className="text-yellow-400 font-bold block mb-1">🎁 Special Bonus</span>
+              Join this academic year and get a free Foundation Term! Your price covers the full next year plus this extra term.
+            </div>
+
+            <p className="text-blue-200 mb-8 leading-relaxed text-sm">
+
             </p>
 
             <ul className="space-y-4 mb-10 flex-1 relative z-10">
@@ -87,7 +95,7 @@ const Pricing: React.FC = () => {
               ))}
             </ul>
 
-            <a 
+            <a
               href="https://8billionideas.typeform.com/to/l8AmmTBr"
               target="_blank"
               rel="noopener noreferrer"

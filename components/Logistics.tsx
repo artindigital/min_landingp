@@ -8,49 +8,49 @@ const Logistics: React.FC = () => {
       icon: <HelpCircle className="w-6 h-6" />,
       title: "What is it?",
       desc: "A 30-week annual programme consisting of six 5-week accredited projects. Students work through high-energy modules at their own pace, supported by live bi-weekly check-ins.",
-      color: "text-blue-600",
-      bg: "bg-blue-50",
-      border: "border-blue-100"
+      color: "text-[#40b4a6]",
+      bg: "bg-[#40b4a6]/10",
+      border: "border-[#40b4a6]/20"
     },
     {
       icon: <Star className="w-6 h-6" />,
       title: "Why sign up?",
       desc: "Your child will build a digital portfolio of work, earn digital certificates for every module, and take part in termly showcases to celebrate their achievements.",
-      color: "text-amber-600",
-      bg: "bg-amber-50",
-      border: "border-amber-100"
+      color: "text-[#ff7828]",
+      bg: "bg-[#ff7828]/10",
+      border: "border-[#ff7828]/20"
     },
     {
       icon: <Users className="w-6 h-6" />,
       title: "Who is it for?",
       desc: "Specifically designed for MVA students in Years 7 to 13 who want an extra edge in their personal development.",
-      color: "text-emerald-600",
-      bg: "bg-emerald-50",
-      border: "border-emerald-100"
+      color: "text-[#fea0f6]",
+      bg: "bg-[#fea0f6]/10",
+      border: "border-[#fea0f6]/20"
     },
     {
       icon: <Monitor className="w-6 h-6" />,
       title: "Where is it accessed?",
       desc: "Fully integrated into Canvas. It’s a seamless part of the MVA learning ecosystem.",
-      color: "text-violet-600",
-      bg: "bg-violet-50",
-      border: "border-violet-100"
+      color: "text-[#ffd632]",
+      bg: "bg-[#ffd632]/10",
+      border: "border-[#ffd632]/20"
     },
     {
       icon: <Calendar className="w-6 h-6" />,
       title: "When does it start?",
-      desc: "Our first cohort begins in March 2026. Register your interest before the Easter break to secure a place.",
-      color: "text-rose-600",
-      bg: "bg-rose-50",
-      border: "border-rose-100"
+      desc: "Our first cohort begins in April 2026. Register your interest now to secure your child's place.",
+      color: "text-[#277ba6]",
+      bg: "bg-[#277ba6]/10",
+      border: "border-[#277ba6]/20"
     },
     {
       icon: <CreditCard className="w-6 h-6" />,
       title: "How much does it cost?",
-      desc: "$500 for the full academic year, including all modules, certificates, and showcase events.",
-      color: "text-slate-600",
-      bg: "bg-slate-100",
-      border: "border-slate-200"
+      desc: "$670 for the full academic year, including all modules, access to the International GCSE content, certificates, and showcase events.",
+      color: "text-[#40b4a6]",
+      bg: "bg-[#40b4a6]/10",
+      border: "border-[#40b4a6]/20"
     }
   ];
 

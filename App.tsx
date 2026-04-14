@@ -1,6 +1,7 @@
 import React from 'react';
 import Navigation from './components/Navigation';
 import Hero from './components/Hero';
+import HughMessage from './components/HughMessage';
 import WhyNow from './components/WhyNow';
 import VideoSection from './components/VideoSection';
 import DemoSection from './components/DemoSection';
@@ -23,11 +24,12 @@ const App: React.FC = () => {
         <VideoSection />
         <GcseSection />
         <CurriculumGrid />
+        <HughMessage />
         <InfoTabs />
         <Pricing />
         <Logistics />
-        <FAQ />
         <JoinForm />
+        <FAQ />
       </main>
       <Footer />
     </div>

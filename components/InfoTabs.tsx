@@ -3,7 +3,7 @@ import { User, CheckCircle } from 'lucide-react';
 
 const InfoTabs: React.FC = () => {
   return (
-    <section id="details" className="bg-[#0C2F69] text-indigo-50 py-24 relative overflow-hidden">
+    <section id="details" className="hidden bg-[#0C2F69] text-indigo-50 py-24 relative overflow-hidden">
       {/* Background patterns */}
       <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-indigo-900/50 to-transparent pointer-events-none"></div>
       
