@@ -32,7 +32,7 @@ const Hero: React.FC = () => {
             </h1>
 
             <p className="text-lg md:text-xl text-slate-700 font-medium mb-4">
-              Minerva Virtual Academy partners with 8billionideas to bring the award-winning critical curriculum to our students. We are moving beyond the exam board to build the capability, resilience, and commercial intelligence your child needs for the future.
+              MVA partners with 8billionideas to bring the award-winning critical curriculum to our students. Enrol your child into a structured programme that builds real-world skills, confidence, and direction, while also giving them access to the International GCSE Global Skills Project.
             </p>
 
             <div>

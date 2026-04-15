@@ -72,7 +72,7 @@ const Pricing: React.FC = () => {
 
             <div className="text-blue-100 mb-6 leading-relaxed text-sm bg-white/10 p-4 rounded-xl border border-white/10">
               <span className="text-yellow-400 font-bold block mb-1">🎁 Special Bonus</span>
-              Join this academic year and get a free Foundation Term! Your price covers the full next year plus this extra term.
+              Join this academic year and get Foundation Term 3 for free! Your price covers the full next year plus this extra term. A phased payment plan is available to spread the cost over three installments.
             </div>
 
             <p className="text-blue-200 mb-8 leading-relaxed text-sm">
@@ -81,10 +81,12 @@ const Pricing: React.FC = () => {
 
             <ul className="space-y-4 mb-10 flex-1 relative z-10">
               {[
-                "6 complete skill-building programmes",
-                "Weekly mentor check-ins",
+                "8 complete skill-building programmes",
+                "Automatic enrolment into the International Skills GCSE",
+                "Access to the dedicated GCSE learning portal",
+                "Reflection Journal to support deeper thinking",
+                "Dedicated mentor support from the 8billionideas team",
                 "Practical projects & challenges",
-                "BigBlueButton online sessions"
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-3">
                   <div className="mt-1 w-5 h-5 rounded-full bg-white/20 text-white flex items-center justify-center shrink-0">
