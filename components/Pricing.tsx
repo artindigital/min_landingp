@@ -82,7 +82,7 @@ const Pricing: React.FC = () => {
             <ul className="space-y-4 mb-10 flex-1 relative z-10">
               {[
                 "8 complete skill-building programmes",
-                "Automatic enrolment into the International Skills GCSE",
+                "Automatic enrolment into the International GCSE Global Skills Projects",
                 "Access to the dedicated GCSE learning portal",
                 "Reflection Journal to support deeper thinking",
                 "Dedicated mentor support from the 8billionideas team",
