@@ -6,6 +6,7 @@ const Pricing: React.FC = () => {
     <section id="pricing" className="py-24 bg-slate-50">
       <div className="max-w-7xl mx-auto px-6">
 
+        {/* Section header */}
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 bg-indigo-100 text-indigo-700 rounded-full text-xs font-bold uppercase tracking-wider mb-4">
             <Sparkles size={12} /> Simple Pricing
@@ -16,6 +17,7 @@ const Pricing: React.FC = () => {
           </p>
         </div>
 
+        {/* Pricing cards */}
         <div className="grid lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
 
           {/* Standard Plan */}
@@ -75,9 +77,7 @@ const Pricing: React.FC = () => {
               Join this academic year and get Foundation Term 3 for free! Your price covers the full next year plus this extra term. A phased payment plan is available to spread the cost over three installments.
             </div>
 
-            <p className="text-blue-200 mb-8 leading-relaxed text-sm">
-
-            </p>
+            <p className="text-blue-200 mb-8 leading-relaxed text-sm"></p>
 
             <ul className="space-y-4 mb-10 flex-1 relative z-10">
               {[

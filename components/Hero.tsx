@@ -57,7 +57,7 @@ const Hero: React.FC = () => {
           >
             <div className="relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/5] md:aspect-square lg:aspect-[4/5]">
               <img
-                src="https://images.pexels.com/photos/4144929/pexels-photo-4144929.jpeg"
+                src="/main-image1.png"
                 alt="Student engaged in active, creative work"
                 className="object-cover w-full h-full"
                 referrerPolicy="no-referrer"

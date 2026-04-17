@@ -1,0 +1,163 @@
+import React from 'react';
+import { Check } from 'lucide-react';
+
+// ─── Pathway data ─────────────────────────────────────────────────────────────
+const pathways = [
+  {
+    emoji: '🚀',
+    badge: 'Recommended',
+    badgeClass: 'bg-indigo-600 text-white',
+    title: 'Option 1: Full Experience',
+    subtitle: 'Online Academy + International GCSE Pathway',
+    description:
+      'The most complete learning journey — combining ongoing skill development with a recognised qualification.',
+    features: [
+      'Access to the 8billionideas Online Academy',
+      '6 pillars of learning per year (Entrepreneurship, Careers, Wellbeing, Leadership, Health & Performance, Financial Literacy)',
+      'Automatic enrolment into the International GCSE Global Skills Projects',
+      'Access to the International GCSE learning portal (70+ modules)',
+      'Reflection Journal and full activity materials',
+      'Structured pathway from learning to final project and certification',
+    ],
+    bestFor: 'Best for students who want both continuous development and a formal qualification',
+    cardClass: 'bg-[#0d2f69] text-white',
+    glowClass: 'bg-blue-500/20',
+    featureIconClass: 'bg-white/20 text-white',
+    featureTextClass: 'text-blue-50',
+    bestForClass: 'bg-white/10 border-white/15 text-blue-100',
+    bestForIconColor: 'text-yellow-400',
+    subtitleClass: 'text-blue-200',
+    descClass: 'text-blue-100',
+  },
+  {
+    emoji: '🌱',
+    badge: 'Flexible',
+    badgeClass: 'bg-emerald-100 text-emerald-700',
+    title: 'Option 2: Online Academy Only',
+    subtitle: 'Ongoing Skills Development',
+    description:
+      'A flexible option focused on building real-world skills across the year.',
+    features: [
+      'Full access to the 8billionideas Online Academy',
+      '6 pillars of learning per year',
+      'Structured content and activities',
+      'Access to 8billionideas Mentors',
+      'Development of confidence, creativity, and future-ready skills',
+    ],
+    bestFor: 'Best for students who want to build skills without committing to the GCSE pathway',
+    cardClass: 'bg-white text-slate-900',
+    glowClass: '',
+    featureIconClass: 'bg-green-100 text-green-600',
+    featureTextClass: 'text-slate-700',
+    bestForClass: 'bg-emerald-50 border-emerald-100 text-emerald-800',
+    bestForIconColor: 'text-emerald-500',
+    subtitleClass: 'text-slate-500',
+    descClass: 'text-slate-600',
+  },
+  {
+    emoji: '🎯',
+    badge: 'Focused',
+    badgeClass: 'bg-violet-100 text-violet-700',
+    title: 'Option 3: GCSE-Focused Pathway',
+    subtitle: 'Introductory Term + GCSE from September',
+    description: 'A more focused route into the qualification.',
+    features: [
+      'Access to 2 courses during this term',
+      'From September: Full enrolment into the International GCSE Global Skills Projects',
+      'Access to 70+ International GCSE modules, Reflection Journal, and project work',
+      'Opportunity to complete and gain the accredited qualification',
+      'Access to 8billionideas Mentors',
+    ],
+    bestFor: 'Best for students who want to focus primarily on achieving the GCSE',
+    cardClass: 'bg-white text-slate-900',
+    glowClass: '',
+    featureIconClass: 'bg-violet-100 text-violet-600',
+    featureTextClass: 'text-slate-700',
+    bestForClass: 'bg-violet-50 border-violet-100 text-violet-800',
+    bestForIconColor: 'text-violet-500',
+    subtitleClass: 'text-slate-500',
+    descClass: 'text-slate-600',
+  },
+];
+
+// ─── Component ────────────────────────────────────────────────────────────────
+const PathwayOptions: React.FC = () => {
+  return (
+    <section id="pathways" className="py-24 bg-white">
+      <div className="max-w-7xl mx-auto px-6">
+
+        {/* Header */}
+        <div className="text-center mb-14">
+          <h2 className="font-serif text-4xl md:text-5xl text-slate-900 font-bold mb-4">
+            Choose the right pathway for your child
+          </h2>
+          <p className="text-slate-600 text-lg max-w-3xl mx-auto leading-relaxed">
+            We offer flexible options to support every student, whether they're looking for a full,
+            immersive experience or a more focused pathway into the International GCSE Global Skills Project.
+          </p>
+        </div>
+
+        {/* Cards */}
+        <div className="grid lg:grid-cols-3 gap-6">
+          {pathways.map((p, idx) => (
+            <div
+              key={idx}
+              className={`relative rounded-[2rem] p-8 flex flex-col shadow-sm border border-slate-100 overflow-hidden transition-transform duration-300 hover:-translate-y-1 hover:shadow-xl ${p.cardClass}`}
+            >
+              {/* Decorative glow for dark card */}
+              {p.glowClass && (
+                <div
+                  className={`absolute top-0 right-0 w-56 h-56 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 ${p.glowClass}`}
+                />
+              )}
+
+              {/* Emoji + badge */}
+              <div className="flex items-center justify-between mb-5 relative z-10">
+                <span className="text-4xl leading-none">{p.emoji}</span>
+                <span className={`text-xs font-bold px-3 py-1 rounded-full ${p.badgeClass}`}>
+                  {p.badge}
+                </span>
+              </div>
+
+              {/* Title */}
+              <h3 className="font-serif text-xl font-bold mb-1 relative z-10">{p.title}</h3>
+              <p className={`text-sm font-semibold mb-3 relative z-10 ${p.subtitleClass}`}>
+                {p.subtitle}
+              </p>
+
+              {/* Description */}
+              <p className={`text-sm leading-relaxed mb-6 relative z-10 ${p.descClass}`}>
+                {p.description}
+              </p>
+
+              {/* Feature list */}
+              <ul className="space-y-3 mb-6 flex-1 relative z-10">
+                {p.features.map((feat, fi) => (
+                  <li key={fi} className="flex items-start gap-3">
+                    <div
+                      className={`mt-0.5 w-5 h-5 rounded-full flex items-center justify-center shrink-0 ${p.featureIconClass}`}
+                    >
+                      <Check size={11} strokeWidth={4} />
+                    </div>
+                    <span className={`text-sm leading-snug ${p.featureTextClass}`}>{feat}</span>
+                  </li>
+                ))}
+              </ul>
+
+              {/* Best-for callout */}
+              <div
+                className={`rounded-xl px-4 py-3 border text-xs font-medium leading-snug relative z-10 ${p.bestForClass}`}
+              >
+                <span className={`mr-1 ${p.bestForIconColor}`}>👉</span>
+                {p.bestFor}
+              </div>
+            </div>
+          ))}
+        </div>
+
+      </div>
+    </section>
+  );
+};
+
+export default PathwayOptions;

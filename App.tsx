@@ -9,6 +9,7 @@ import GcseSection from './components/GcseSection';
 import CurriculumGrid from './components/CurriculumGrid';
 import InfoTabs from './components/InfoTabs';
 import Logistics from './components/Logistics';
+import PathwayOptions from './components/PathwayOptions';
 import Pricing from './components/Pricing';
 import FAQ from './components/FAQ';
 import JoinForm from './components/JoinForm';
@@ -26,6 +27,7 @@ const App: React.FC = () => {
         <CurriculumGrid />
         <HughMessage />
         <InfoTabs />
+        <PathwayOptions />
         <Pricing />
         <Logistics />
         <JoinForm />
