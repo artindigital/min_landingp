@@ -93,7 +93,7 @@ const PathwayOptions: React.FC = () => {
           </h2>
           <p className="text-slate-600 text-lg max-w-3xl mx-auto leading-relaxed">
             We offer flexible options to support every student, whether they're looking for a full,
-            immersive experience or a more focused pathway into the International GCSE Global Skills Project.
+            immersive experience or a more focused pathway into the International GCSE Global Skills Projects.
           </p>
         </div>
 

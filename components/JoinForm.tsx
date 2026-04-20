@@ -22,7 +22,7 @@ const JoinForm: React.FC = () => {
           <div className="lg:col-span-2 bg-white p-10 md:p-16 rounded-3xl shadow-sm border border-slate-200 flex flex-col items-center justify-center text-center h-full">
             <h3 className="font-serif text-3xl font-bold text-slate-900 mb-6">Start their journey today</h3>
             <p className="text-slate-600 text-lg mb-10 max-w-lg leading-relaxed">
-              Enrol your child into the 8billionideas programme and International Skills GCSE pathway. Secure their place now to give them immediate access to the courses and dedicated mentorship.
+              Enrol your child into the 8billionideas programme and International GCSE Global Skills Projects pathway. Secure their place now to give them immediate access to the courses and dedicated mentorship.
             </p>
 
             <a
