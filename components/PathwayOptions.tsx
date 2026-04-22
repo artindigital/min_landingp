@@ -11,6 +11,13 @@ const pathways = [
     subtitle: 'Online Academy + International GCSE Pathway',
     description:
       'The most complete learning journey — combining ongoing skill development with a recognised qualification.',
+    price: '£495',
+    priceUsd: '≈ $630',
+    priceUsdClass: 'text-blue-300',
+    priceNote: 'per student / per year',
+    priceClass: 'text-white',
+    priceNoteClass: 'text-blue-200',
+    priceDividerClass: 'border-white/15',
     features: [
       'Access to the 8billionideas Online Academy',
       '6 pillars of learning per year (Entrepreneurship, Careers, Wellbeing, Leadership, Health & Performance, Financial Literacy)',
@@ -37,10 +44,17 @@ const pathways = [
     subtitle: 'Ongoing Skills Development',
     description:
       'A flexible option focused on building real-world skills across the year.',
+    price: '£295',
+    priceUsd: '≈ $375',
+    priceUsdClass: 'text-slate-400',
+    priceNote: 'per student / per year',
+    priceClass: 'text-emerald-600',
+    priceNoteClass: 'text-slate-500',
+    priceDividerClass: 'border-slate-100',
     features: [
-      'Full access to the 8billionideas Online Academy',
-      '6 pillars of learning per year',
-      'Structured content and activities',
+      'Access to 2 courses this term',
+      'Full access to all 6 courses from next academic year',
+      'Structured content and activities across 6 pillars of learning',
       'Access to 8billionideas Mentors',
       'Development of confidence, creativity, and future-ready skills',
     ],
@@ -51,30 +65,6 @@ const pathways = [
     featureTextClass: 'text-slate-700',
     bestForClass: 'bg-emerald-50 border-emerald-100 text-emerald-800',
     bestForIconColor: 'text-emerald-500',
-    subtitleClass: 'text-slate-500',
-    descClass: 'text-slate-600',
-  },
-  {
-    emoji: '🎯',
-    badge: 'Focused',
-    badgeClass: 'bg-violet-100 text-violet-700',
-    title: 'Option 3: GCSE-Focused Pathway',
-    subtitle: 'Introductory Term + GCSE from September',
-    description: 'A more focused route into the qualification.',
-    features: [
-      'Access to 2 courses during this term',
-      'From September: Full enrolment into the International GCSE Global Skills Projects',
-      'Access to 70+ International GCSE modules, Reflection Journal, and project work',
-      'Opportunity to complete and gain the accredited qualification',
-      'Access to 8billionideas Mentors',
-    ],
-    bestFor: 'Best for students who want to focus primarily on achieving the GCSE',
-    cardClass: 'bg-white text-slate-900',
-    glowClass: '',
-    featureIconClass: 'bg-violet-100 text-violet-600',
-    featureTextClass: 'text-slate-700',
-    bestForClass: 'bg-violet-50 border-violet-100 text-violet-800',
-    bestForIconColor: 'text-violet-500',
     subtitleClass: 'text-slate-500',
     descClass: 'text-slate-600',
   },
@@ -98,7 +88,7 @@ const PathwayOptions: React.FC = () => {
         </div>
 
         {/* Cards */}
-        <div className="grid lg:grid-cols-3 gap-6">
+        <div className="grid lg:grid-cols-2 gap-6 max-w-4xl mx-auto">
           {pathways.map((p, idx) => (
             <div
               key={idx}
@@ -126,9 +116,20 @@ const PathwayOptions: React.FC = () => {
               </p>
 
               {/* Description */}
-              <p className={`text-sm leading-relaxed mb-6 relative z-10 ${p.descClass}`}>
+              <p className={`text-sm leading-relaxed mb-4 relative z-10 ${p.descClass}`}>
                 {p.description}
               </p>
+
+              {/* Price */}
+              <div className={`border-t pb-5 pt-4 mb-2 relative z-10 ${p.priceDividerClass}`}>
+                <div className="flex items-baseline gap-2 flex-wrap">
+                  <span className={`font-serif text-3xl font-bold tracking-tight ${p.priceClass}`}>
+                    {p.price}
+                  </span>
+                  <span className={`text-sm font-semibold ${p.priceUsdClass}`}>{p.priceUsd}</span>
+                  <span className={`text-xs font-medium ${p.priceNoteClass}`}>{p.priceNote}</span>
+                </div>
+              </div>
 
               {/* Feature list */}
               <ul className="space-y-3 mb-6 flex-1 relative z-10">

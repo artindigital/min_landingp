@@ -61,14 +61,16 @@ const Pricing: React.FC = () => {
             </div>
 
             <div className="flex flex-col gap-1 mb-2">
-              <div className="flex items-baseline gap-2">
-                <span className="text-4xl md:text-5xl font-serif font-bold">£495 / $670</span>
+              <div className="text-xs font-semibold text-blue-300 uppercase tracking-wider mb-1">Starting from</div>
+              <div className="flex items-baseline gap-2 flex-wrap">
+                <span className="text-4xl md:text-5xl font-serif font-bold">£295</span>
+                <span className="text-2xl font-serif font-semibold text-blue-300">≈ $375</span>
                 <span className="text-blue-200 font-medium">/year</span>
               </div>
             </div>
 
             <div className="mb-6 flex flex-wrap gap-2">
-              <span className="inline-block bg-rose-500 text-white text-xs font-bold px-2 py-1 rounded">50% OFF</span>
+              <span className="inline-block bg-rose-500 text-white text-xs font-bold px-2 py-1 rounded">70% OFF</span>
               <span className="inline-block bg-blue-500/30 border border-blue-400/30 text-white text-xs font-bold px-2 py-1 rounded">Phased payment plan available</span>
             </div>
 
