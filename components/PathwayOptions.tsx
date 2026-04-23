@@ -52,9 +52,9 @@ const pathways = [
     priceNoteClass: 'text-slate-500',
     priceDividerClass: 'border-slate-100',
     features: [
-      'Access to 2 courses this term',
-      'Full access to all 6 courses from next academic year',
-      'Structured content and activities across 6 pillars of learning',
+      'Full access to the 8billionideas Online Academy',
+      '6 pillars of learning per year',
+      'Structured content and activities',
       'Access to 8billionideas Mentors',
       'Development of confidence, creativity, and future-ready skills',
     ],
@@ -65,6 +65,37 @@ const pathways = [
     featureTextClass: 'text-slate-700',
     bestForClass: 'bg-emerald-50 border-emerald-100 text-emerald-800',
     bestForIconColor: 'text-emerald-500',
+    subtitleClass: 'text-slate-500',
+    descClass: 'text-slate-600',
+  },
+  {
+    emoji: '🎯',
+    badge: 'Focused',
+    badgeClass: 'bg-violet-100 text-violet-700',
+    title: 'Option 3: GCSE-Focused Pathway',
+    subtitle: 'Introductory Term + GCSE from September',
+    description: 'A more focused route into the qualification.',
+    price: '£395',
+    priceUsd: '≈ $505',
+    priceUsdClass: 'text-slate-400',
+    priceNote: 'per student / per year',
+    priceClass: 'text-violet-600',
+    priceNoteClass: 'text-slate-500',
+    priceDividerClass: 'border-slate-100',
+    features: [
+      'Access to 2 courses during this term',
+      'From September: Full enrolment into the International GCSE Global Skills Projects',
+      'Access to 70+ International GCSE modules, Reflection Journal, and project work',
+      'Opportunity to complete and gain the accredited qualification',
+      'Access to 8billionideas Mentors',
+    ],
+    bestFor: 'Best for students who want to focus primarily on achieving the GCSE',
+    cardClass: 'bg-white text-slate-900',
+    glowClass: '',
+    featureIconClass: 'bg-violet-100 text-violet-600',
+    featureTextClass: 'text-slate-700',
+    bestForClass: 'bg-violet-50 border-violet-100 text-violet-800',
+    bestForIconColor: 'text-violet-500',
     subtitleClass: 'text-slate-500',
     descClass: 'text-slate-600',
   },
@@ -88,7 +119,7 @@ const PathwayOptions: React.FC = () => {
         </div>
 
         {/* Cards */}
-        <div className="grid lg:grid-cols-2 gap-6 max-w-4xl mx-auto">
+        <div className="grid lg:grid-cols-3 gap-6">
           {pathways.map((p, idx) => (
             <div
               key={idx}
