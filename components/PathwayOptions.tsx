@@ -174,7 +174,7 @@ const PathwayOptions: React.FC = () => {
                 </div>
                 {p.originalPrice && (
                   <p className="mt-2 text-[17px] font-semibold text-red-400 line-through">
-                    Naturally costs {p.originalPrice}
+                    Normally costs {p.originalPrice}
                   </p>
                 )}
               </div>
