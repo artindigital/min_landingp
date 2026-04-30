@@ -71,7 +71,7 @@ const CurriculumGrid: React.FC = () => {
         <div className="inline-block px-3 py-1 bg-slate-100 text-slate-600 rounded-lg text-sm font-bold mb-4 uppercase tracking-wider">The most future-focused curriculum</div>
         <h2 className="font-serif text-5xl md:text-6xl mb-6 text-slate-900 font-bold">Education for a lifetime</h2>
         <p className="text-slate-600 max-w-2xl mx-auto text-xl font-medium">
-          Six exclusive pillars designed to equip you with the toolkit for a successful, balanced life.
+          8billionideas Online Academy offers six exclusive pillars designed to equip you with the toolkit for a successful, balanced life.
         </p>
       </div>
 

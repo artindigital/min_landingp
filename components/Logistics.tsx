@@ -7,7 +7,7 @@ const Logistics: React.FC = () => {
     {
       icon: <HelpCircle className="w-6 h-6" />,
       title: "What is it?",
-      desc: "A 30-week annual programme consisting of six 5-week accredited projects. Students work through high-energy modules at their own pace, supported by live bi-weekly check-ins.",
+      desc: "Prime access to six accredited programmes per year and the opportunity to study for an IGCSE in Global Skills . Students pick the pathway that best suits their needs and work through high-energy modules at their own pace, supported by live bi-weekly check-ins.",
       color: "text-[#40b4a6]",
       bg: "bg-[#40b4a6]/10",
       border: "border-[#40b4a6]/20"
@@ -39,7 +39,7 @@ const Logistics: React.FC = () => {
     {
       icon: <Calendar className="w-6 h-6" />,
       title: "When does it start?",
-      desc: "Our first cohort begins in April 2026. Register your interest now to secure your child's place.",
+      desc: "Our first cohort begins in June 2026. Register your interest now to secure your child's place.",
       color: "text-[#277ba6]",
       bg: "bg-[#277ba6]/10",
       border: "border-[#277ba6]/20"
@@ -47,7 +47,7 @@ const Logistics: React.FC = () => {
     {
       icon: <CreditCard className="w-6 h-6" />,
       title: "How much does it cost?",
-      desc: "$670 for the full academic year, including all modules, access to the International GCSE content, certificates, and showcase events.",
+      desc: "Depending on the pathway chosen, your child will pay between £295 and £495 for the full academic year, including all modules, access to the International GCSE content, certificates, and showcase events.",
       color: "text-[#40b4a6]",
       bg: "bg-[#40b4a6]/10",
       border: "border-[#40b4a6]/20"

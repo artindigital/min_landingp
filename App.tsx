@@ -23,12 +23,10 @@ const App: React.FC = () => {
         <Hero />
         <WhyNow />
         <VideoSection />
-        <GcseSection />
         <CurriculumGrid />
-        <HughMessage />
+        <GcseSection />
         <InfoTabs />
         <PathwayOptions />
-        <Pricing />
         <Logistics />
         <JoinForm />
         <FAQ />

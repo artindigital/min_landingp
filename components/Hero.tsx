@@ -19,13 +19,7 @@ const Hero: React.FC = () => {
             transition={{ duration: 0.7, type: "spring" }}
             className="text-left"
           >
-            <motion.div
-              whileHover={{ scale: 1.05 }}
-              className="inline-flex items-center gap-2 px-4 py-1.5 mb-8 text-sm font-bold tracking-wide uppercase text-indigo-700 bg-white shadow-sm rounded-full border border-indigo-100"
-            >
-              <Sparkles size={14} className="text-yellow-500 fill-yellow-500" />
-              Exciting New Partnership
-            </motion.div>
+
 
             <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl leading-[1.1] text-slate-900 tracking-tight mb-6 font-bold">
               Empowering the next generation of <span className="italic text-transparent bg-clip-text bg-gradient-to-r from-violet-600 via-fuchsia-500 to-rose-500">world-changers</span>
@@ -55,14 +49,14 @@ const Hero: React.FC = () => {
             transition={{ delay: 0.2, duration: 0.7, type: "spring" }}
             className="relative"
           >
-            <div className="relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/5] md:aspect-square lg:aspect-[4/5]">
-              <img
-                src="/main-image1.png"
-                alt="Student engaged in active, creative work"
-                className="object-cover w-full h-full"
-                referrerPolicy="no-referrer"
+            <div className="relative rounded-3xl overflow-hidden shadow-2xl" style={{ aspectRatio: '9/16', maxHeight: '640px' }}>
+              <iframe
+                src="https://www.youtube.com/embed/0gexfcCyHmg?autoplay=1&mute=1&loop=1&playlist=0gexfcCyHmg&controls=0&rel=0&modestbranding=1"
+                title="Minerva x 8billionideas"
+                allow="autoplay; encrypted-media"
+                allowFullScreen
+                className="absolute inset-0 w-full h-full border-0"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-900/40 to-transparent mix-blend-multiply"></div>
             </div>
           </motion.div>
 

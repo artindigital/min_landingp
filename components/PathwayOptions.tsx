@@ -10,11 +10,12 @@ const pathways = [
     title: 'Option 1: Full Experience',
     subtitle: 'Online Academy + International GCSE Pathway',
     description:
-      'The most complete learning journey — combining ongoing skill development with a recognised qualification.',
+      'The most complete learning journey, combining ongoing skill development with a recognised qualification.',
     price: '£495',
     priceUsd: '≈ $630',
     priceUsdClass: 'text-blue-300',
     priceNote: 'per student / per year',
+    originalPrice: '£1,000 / year',
     priceClass: 'text-white',
     priceNoteClass: 'text-blue-200',
     priceDividerClass: 'border-white/15',
@@ -27,6 +28,9 @@ const pathways = [
       'Structured pathway from learning to final project and certification',
     ],
     bestFor: 'Best for students who want both continuous development and a formal qualification',
+    ctaLabel: 'Enrol in Full Experience',
+    ctaLink: 'https://8billionideas.typeform.com/to/l8AmmTBr',
+    ctaClass: 'bg-white text-[#0d2f69] hover:bg-blue-50',
     cardClass: 'bg-[#0d2f69] text-white',
     glowClass: 'bg-blue-500/20',
     featureIconClass: 'bg-white/20 text-white',
@@ -40,7 +44,7 @@ const pathways = [
     emoji: '🌱',
     badge: 'Flexible',
     badgeClass: 'bg-emerald-100 text-emerald-700',
-    title: 'Option 2: Online Academy Only',
+    title: 'Option 2: 8billionideas Online Academy Only',
     subtitle: 'Ongoing Skills Development',
     description:
       'A flexible option focused on building real-world skills across the year.',
@@ -48,17 +52,21 @@ const pathways = [
     priceUsd: '≈ $375',
     priceUsdClass: 'text-slate-400',
     priceNote: 'per student / per year',
+    originalPrice: null,
     priceClass: 'text-emerald-600',
     priceNoteClass: 'text-slate-500',
     priceDividerClass: 'border-slate-100',
     features: [
-      'Full access to the 8billionideas Online Academy',
-      '6 pillars of learning per year',
+      'Access to the 8billionideas Online Academy',
+      '6 pillars of learning per year (Entrepreneurship, Careers, Wellbeing, Leadership, Health & Performance, Financial Literacy)',
       'Structured content and activities',
       'Access to 8billionideas Mentors',
       'Development of confidence, creativity, and future-ready skills',
     ],
     bestFor: 'Best for students who want to build skills without committing to the GCSE pathway',
+    ctaLabel: 'Enrol in Online Academy',
+    ctaLink: 'https://8billionideas.typeform.com/to/l8AmmTBr',
+    ctaClass: 'bg-emerald-600 text-white hover:bg-emerald-700',
     cardClass: 'bg-white text-slate-900',
     glowClass: '',
     featureIconClass: 'bg-green-100 text-green-600',
@@ -72,13 +80,14 @@ const pathways = [
     emoji: '🎯',
     badge: 'Focused',
     badgeClass: 'bg-violet-100 text-violet-700',
-    title: 'Option 3: GCSE-Focused Pathway',
-    subtitle: 'Introductory Term + GCSE from September',
+    title: 'Option 3: IGCSE-Focused Pathway',
+    subtitle: 'Access to the IGCSE Global Skills Projects from September',
     description: 'A more focused route into the qualification.',
     price: '£395',
     priceUsd: '≈ $505',
     priceUsdClass: 'text-slate-400',
     priceNote: 'per student / per year',
+    originalPrice: null,
     priceClass: 'text-violet-600',
     priceNoteClass: 'text-slate-500',
     priceDividerClass: 'border-slate-100',
@@ -89,7 +98,10 @@ const pathways = [
       'Opportunity to complete and gain the accredited qualification',
       'Access to 8billionideas Mentors',
     ],
-    bestFor: 'Best for students who want to focus primarily on achieving the GCSE',
+    bestFor: 'Best for students who want to focus primarily on achieving the IGCSE',
+    ctaLabel: 'Enrol in IGCSE Pathway',
+    ctaLink: 'https://8billionideas.typeform.com/to/l8AmmTBr',
+    ctaClass: 'bg-violet-600 text-white hover:bg-violet-700',
     cardClass: 'bg-white text-slate-900',
     glowClass: '',
     featureIconClass: 'bg-violet-100 text-violet-600',
@@ -160,6 +172,11 @@ const PathwayOptions: React.FC = () => {
                   <span className={`text-sm font-semibold ${p.priceUsdClass}`}>{p.priceUsd}</span>
                   <span className={`text-xs font-medium ${p.priceNoteClass}`}>{p.priceNote}</span>
                 </div>
+                {p.originalPrice && (
+                  <p className="mt-2 text-[17px] font-semibold text-red-400 line-through">
+                    Naturally costs {p.originalPrice}
+                  </p>
+                )}
               </div>
 
               {/* Feature list */}
@@ -183,6 +200,16 @@ const PathwayOptions: React.FC = () => {
                 <span className={`mr-1 ${p.bestForIconColor}`}>👉</span>
                 {p.bestFor}
               </div>
+
+              {/* CTA button */}
+              <a
+                href={p.ctaLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`mt-5 relative z-10 block w-full text-center rounded-full py-3 px-6 text-sm font-bold tracking-wide transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg ${p.ctaClass}`}
+              >
+                {p.ctaLabel}
+              </a>
             </div>
           ))}
         </div>

@@ -14,13 +14,11 @@ const GcseSection: React.FC = () => {
 
           {/* Left Column: Content */}
           <div className="space-y-8">
-            <div className="inline-flex items-center gap-2 px-3 py-1 bg-white/10 text-violet-300 rounded-lg text-sm font-bold uppercase tracking-wider border border-white/10">
-              <Award size={16} /> Exclusive Access
-            </div>
+
 
             <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
-              Prime access to the <span> </span>
-              <span className="italic text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-fuchsia-400">most important new GCSE in a generation</span>
+              Prime access from September 2026 <span> </span>
+              <span className="italic text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-fuchsia-400">to the most important new IGCSE in a generation</span>
             </h2>
 
             <p className="text-xl text-slate-300 font-medium leading-relaxed">
@@ -39,7 +37,7 @@ const GcseSection: React.FC = () => {
                   <Globe size={24} />
                 </div>
                 <h4 className="text-xl font-bold mb-3">First Global Partner</h4>
-                <p className="text-slate-400">MVA is the first Global Virtual School Partner to deliver this pioneering International GCSE.</p>
+                <p className="text-slate-400">MVA is the first Global Online School Partner to deliver this pioneering International GCSE.</p>
               </motion.div>
 
               <motion.div
