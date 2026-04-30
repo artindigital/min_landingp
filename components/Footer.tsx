@@ -10,9 +10,9 @@ const Footer: React.FC = () => {
           <div className="space-y-6 flex flex-col items-center md:items-start text-center md:text-left">
             <div className="mb-4">
               <img
-                src="/mvax8billlogos.png"
+                src="/minerva-8bill-logo.png"
                 alt="Minerva x 8billionideas Logo"
-                className="h-10 w-auto object-contain"
+                className="h-14 w-auto object-contain"
               />
               <span className="hidden text-2xl font-bold">8billionideas</span>
             </div>

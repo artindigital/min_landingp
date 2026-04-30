@@ -54,7 +54,7 @@ const Pricing: React.FC = () => {
             <div className="absolute top-0 right-0 bg-blue-500/20 w-64 h-64 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
 
             <div className="flex justify-between items-start mb-2">
-              <div className="text-sm font-bold text-blue-100 uppercase tracking-wide">Special Offer</div>
+              <div className="text-sm font-bold text-blue-100 uppercase tracking-wide">Special Offer for MVA Students</div>
               <div className="px-3 py-1 bg-white/10 rounded-full text-xs font-bold flex items-center gap-1 border border-white/20">
                 <span className="font-serif">MVA Students</span>
               </div>
@@ -75,7 +75,7 @@ const Pricing: React.FC = () => {
             </div>
 
             <div className="text-blue-100 mb-6 leading-relaxed text-sm bg-white/10 p-4 rounded-xl border border-white/10">
-              <span className="text-yellow-400 font-bold block mb-1">🎁 Special Bonus</span>
+              <span className="text-yellow-400 font-bold block mb-1">🎁 Early Bird Offer</span>
               Join this academic year and get Foundation Term 3 for free! Your price covers the full next year plus this extra term. A phased payment plan is available to spread the cost over three installments.
             </div>
 
