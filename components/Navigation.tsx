@@ -22,7 +22,7 @@ const Navigation: React.FC = () => {
     >
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
         <div className="flex items-center gap-2">
-          <img src="/navbar-logo-mva.png" alt="Minerva x 8billionideas" className="h-10 object-contain" />
+          <img src="/minerva-8bill-logo.png" alt="Minerva x 8billionideas" className="h-14 object-contain" />
         </div>
 
         {/* Desktop Links */}

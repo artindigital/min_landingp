@@ -92,7 +92,6 @@ const pathways = [
     priceNoteClass: 'text-slate-500',
     priceDividerClass: 'border-slate-100',
     features: [
-      'Access to 2 courses during this term',
       'From September: Full enrolment into the International GCSE Global Skills Projects',
       'Access to 70+ International GCSE modules, Reflection Journal, and project work',
       'Opportunity to complete and gain the accredited qualification',
