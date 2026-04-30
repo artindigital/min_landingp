@@ -38,7 +38,7 @@ const JoinForm: React.FC = () => {
             <div className="mt-8 flex items-start gap-3 text-left bg-blue-50 p-4 rounded-xl max-w-lg">
               <Clock className="text-blue-600 shrink-0 mt-0.5" size={18} />
               <p className="text-sm text-slate-600">
-                <strong>Please note:</strong> After filling out the form and processing the payment, you will receive access details for your child's year group programmes (Entrepreneurship and Careers) within 24-48 hours.
+                <strong>Please note:</strong> After filling out the form and processing the payment, you will receive a confirmation email containing more information about the starting dates for your child's year group programmes.
               </p>
             </div>
 
