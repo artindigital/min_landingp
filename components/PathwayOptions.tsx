@@ -11,7 +11,7 @@ const pathways = [
     subtitle: 'Online Academy + International GCSE Pathway',
     description:
       'The most complete learning journey, combining ongoing skill development with a recognised qualification.',
-    weeklyCommitment: '~2–3 hrs / week',
+    weeklyCommitment: 'Commitment of ~4–6 hrs / week',
     weeklyCommitmentClass: 'bg-white/15 text-blue-100',
     price: '£495',
     priceUsd: '≈ $630',
@@ -50,7 +50,7 @@ const pathways = [
     subtitle: 'Ongoing Skills Development',
     description:
       'A flexible option focused on building real-world skills across the year.',
-    weeklyCommitment: '~1–2 hrs / week',
+    weeklyCommitment: 'Commitment of ~1–2 hrs / week',
     weeklyCommitmentClass: 'bg-emerald-50 text-emerald-700',
     price: '£295',
     priceUsd: '≈ $375',
@@ -87,7 +87,7 @@ const pathways = [
     title: 'Option 3: IGCSE-Focused Pathway',
     subtitle: 'Access to the IGCSE Global Skills Projects from September',
     description: 'A more focused route into the qualification.',
-    weeklyCommitment: '~2–3 hrs / week',
+    weeklyCommitment: 'Commitment of~3-4 hrs / week',
     weeklyCommitmentClass: 'bg-violet-50 text-violet-700',
     price: '£395',
     priceUsd: '≈ $505',
