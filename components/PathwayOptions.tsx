@@ -87,7 +87,7 @@ const pathways = [
     title: 'Option 3: IGCSE-Focused Pathway',
     subtitle: 'Access to the IGCSE Global Skills Projects from September',
     description: 'A more focused route into the qualification.',
-    weeklyCommitment: 'Commitment of~3-4 hrs / week',
+    weeklyCommitment: 'Commitment of ~3-4 hrs / week',
     weeklyCommitmentClass: 'bg-violet-50 text-violet-700',
     price: '£395',
     priceUsd: '≈ $505',
