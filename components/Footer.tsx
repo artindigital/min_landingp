@@ -21,8 +21,7 @@ const Footer: React.FC = () => {
               8billionideas' mission is to give every student on the planet the skills and belief to change the world
             </p>
             <div className="space-y-3 text-sm text-slate-300">
-              <a href="mailto:hello@8billionideas.com" className="block hover:text-white transition-colors">hello@8billionideas.com</a>
-              <a href="tel:02077540398" className="block hover:text-white transition-colors">020 7754 0398</a>
+              <a href="mailto:onlineacademy@8billionideas.com" className="block hover:text-white transition-colors">onlineacademy@8billionideas.com</a>
               <a href="https://8billionideas.notion.site/Privacy-Policy-0d819775ea1d4a0a8bdf36d8bdaedd05" className="block hover:text-white transition-colors">Privacy Policy</a>
             </div>
           </div>

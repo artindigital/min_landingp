@@ -51,7 +51,7 @@ const Hero: React.FC = () => {
           >
             <div className="relative rounded-3xl overflow-hidden shadow-2xl" style={{ aspectRatio: '9/16', maxHeight: '640px' }}>
               <iframe
-                src="https://www.youtube.com/embed/0gexfcCyHmg?autoplay=1&mute=1&loop=1&playlist=0gexfcCyHmg&controls=0&rel=0&modestbranding=1"
+                src="https://www.youtube.com/embed/GlrG-RKVlkQ?autoplay=1&mute=1&loop=1&playlist=GlrG-RKVlkQ&controls=0&rel=0&modestbranding=1"
                 title="Minerva x 8billionideas"
                 allow="autoplay; encrypted-media"
                 allowFullScreen

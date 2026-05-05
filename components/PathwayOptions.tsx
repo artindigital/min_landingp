@@ -1,5 +1,5 @@
 import React from 'react';
-import { Check } from 'lucide-react';
+import { Check, Clock } from 'lucide-react';
 
 // ─── Pathway data ─────────────────────────────────────────────────────────────
 const pathways = [
@@ -11,6 +11,8 @@ const pathways = [
     subtitle: 'Online Academy + International GCSE Pathway',
     description:
       'The most complete learning journey, combining ongoing skill development with a recognised qualification.',
+    weeklyCommitment: '~2–3 hrs / week',
+    weeklyCommitmentClass: 'bg-white/15 text-blue-100',
     price: '£495',
     priceUsd: '≈ $630',
     priceUsdClass: 'text-blue-300',
@@ -48,6 +50,8 @@ const pathways = [
     subtitle: 'Ongoing Skills Development',
     description:
       'A flexible option focused on building real-world skills across the year.',
+    weeklyCommitment: '~1–2 hrs / week',
+    weeklyCommitmentClass: 'bg-emerald-50 text-emerald-700',
     price: '£295',
     priceUsd: '≈ $375',
     priceUsdClass: 'text-slate-400',
@@ -83,6 +87,8 @@ const pathways = [
     title: 'Option 3: IGCSE-Focused Pathway',
     subtitle: 'Access to the IGCSE Global Skills Projects from September',
     description: 'A more focused route into the qualification.',
+    weeklyCommitment: '~2–3 hrs / week',
+    weeklyCommitmentClass: 'bg-violet-50 text-violet-700',
     price: '£395',
     priceUsd: '≈ $505',
     priceUsdClass: 'text-slate-400',
@@ -98,6 +104,8 @@ const pathways = [
       'Access to 8billionideas Mentors',
     ],
     bestFor: 'Best for students who want to focus primarily on achieving the IGCSE',
+    learnMoreLink: 'https://www.oxfordaqa.com/news/announcing-a-new-global-partnership-with-8billionideas-to-deliver-international-gcse-global-skills-projects/',
+    learnMoreLabel: 'Find out more on the OxfordAQA website',
     ctaLabel: 'Enrol in IGCSE Pathway',
     ctaLink: 'https://8billionideas.typeform.com/to/l8AmmTBr',
     ctaClass: 'bg-violet-600 text-white hover:bg-violet-700',
@@ -158,9 +166,17 @@ const PathwayOptions: React.FC = () => {
               </p>
 
               {/* Description */}
-              <p className={`text-sm leading-relaxed mb-4 relative z-10 ${p.descClass}`}>
+              <p className={`text-sm leading-relaxed mb-3 relative z-10 ${p.descClass}`}>
                 {p.description}
               </p>
+
+              {/* Weekly commitment pill */}
+              <div className="mb-4 relative z-10">
+                <span className={`inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-full ${p.weeklyCommitmentClass}`}>
+                  <Clock size={12} />
+                  {p.weeklyCommitment}
+                </span>
+              </div>
 
               {/* Price */}
               <div className={`border-t pb-5 pt-4 mb-2 relative z-10 ${p.priceDividerClass}`}>
@@ -199,6 +215,19 @@ const PathwayOptions: React.FC = () => {
                 <span className={`mr-1 ${p.bestForIconColor}`}>👉</span>
                 {p.bestFor}
               </div>
+
+              {/* OxfordAQA learn more link (Option 3 only) */}
+              {p.learnMoreLink && (
+                <a
+                  href={p.learnMoreLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-3 relative z-10 inline-flex items-center gap-1 text-xs font-semibold text-violet-600 hover:text-violet-800 underline underline-offset-2 transition-colors"
+                >
+                  {p.learnMoreLabel}
+                  <span aria-hidden>↗</span>
+                </a>
+              )}
 
               {/* CTA button */}
               <a

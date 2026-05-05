@@ -35,8 +35,8 @@ const JoinForm: React.FC = () => {
               <ArrowRight className="group-hover:translate-x-1 transition-transform" />
             </a>
 
-            <div className="mt-8 flex items-start gap-3 text-left bg-blue-50 p-4 rounded-xl max-w-lg">
-              <Clock className="text-blue-600 shrink-0 mt-0.5" size={18} />
+            <div className="mt-8 flex items-start gap-3 text-left bg-green-50 p-4 rounded-xl max-w-lg">
+              <Clock className="text-green-600 shrink-0 mt-0.5" size={18} />
               <p className="text-sm text-slate-600">
                 <strong>Please note:</strong> After filling out the form and processing the payment, you will receive a confirmation email containing more information about the starting dates for your child's year group programmes.
               </p>
@@ -54,13 +54,13 @@ const JoinForm: React.FC = () => {
             {/* Help Card */}
             <div className="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm">
               <h3 className="font-bold text-slate-900 text-lg mb-4">Need Help?</h3>
-              <div className="flex items-start gap-4 p-4 bg-blue-50 rounded-2xl">
-                <div className="bg-blue-100 p-2 rounded-lg text-blue-600">
+              <div className="flex items-start gap-4 p-4 bg-green-50 rounded-2xl">
+                <div className="bg-green-100 p-2 rounded-lg text-green-600">
                   <Mail size={20} />
                 </div>
                 <div>
                   <div className="text-xs font-bold text-slate-500 uppercase">Email us</div>
-                  <a href="mailto:hello@8billionideas.com" className="text-slate-900 font-bold hover:text-blue-600 break-all">hello@8billionideas.com</a>
+                  <a href="mailto:onlineacademy@8billionideas.com" className="text-xs text-slate-900 font-bold hover:text-green-700 break-all">onlineacademy@8billionideas.com</a>
                 </div>
               </div>
             </div>
