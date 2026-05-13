@@ -63,7 +63,7 @@ const faqs: FaqItem[] = [
       <>
         Yes, safeguarding and student wellbeing are a key priority across all Online Academy programmes. You can view our full safeguarding policy here:{' '}
         <a
-          href="/Safeguarding%20Policy_%20Online%20Academy_8bill.pdf"
+          href="/safeguarding_8bill.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className="text-violet-600 underline hover:text-violet-800 font-semibold transition-colors"
