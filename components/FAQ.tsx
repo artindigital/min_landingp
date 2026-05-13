@@ -30,7 +30,7 @@ const faqs: FaqItem[] = [
   },
   {
     question: "Can my child join the International GCSE course later in the year? ",
-    answer: 'Yes, students can join the programme up until December of the academic year. As all course content is hosted on Canvas, late joiners can catch up independently using previously released materials and tutorials.'
+    answer: 'Yes, students can join this GCSE at any point, completing the two years worth of GCSE content and be entered during the February - May examination diet. As all course content is hosted on Canvas, late joiners can catch up independently using previously released materials and tutorials.'
   },
   {
     question: "Is this included in the Minerva tuition?",
@@ -38,7 +38,7 @@ const faqs: FaqItem[] = [
   },
   {
     question: "Is there a registration deadline for the OxfordAQA qualification?",
-    answer: 'Yes. To be registered for the Global Skills Project GCSE without penalty, students should be enrolled by February of their first academic year. Enrolments processed after February may incur a late entry fee set by OxfordAQA. The final registration cut-off for the current exam cycle is May of the student\'s presentation year (Year 2 of the GCSE programme). Beyond this point, students would be registered for the following academic year, in line with OxfordAQA deadlines. It is not recommended that Year 13 students under take this qualification, as well as students at certain points in the academic year who are in Year 10, 11 and 12.'
+    answer: 'Yes. To be registered for the Global Skills Project GCSE, students should be enrolled by February of their first academic year. The final registration cut-off for the current exam cycle is May of the student\'s presentation year (Year 2 of the GCSE programme). Beyond this point, students would be registered for the following academic year, in line with OxfordAQA deadlines. It is not recommended that Year 13 students under take this qualification, as well as students at certain points in the academic year who are in Year 10, 11 and 12.'
   },
   {
     question: "Is there a withdrawl policy?",
@@ -46,12 +46,29 @@ const faqs: FaqItem[] = [
       <>
         Once a student commits to undertaking the International GCSE, please refer to our{' '}
         <a
-          href="https://docs.google.com/document/d/1kgLiqWJgNSqbckdZCsj33uGBaiMzLSxhgq4abFBjjco/edit?usp=sharing"
+          href="/Refund%20Policy_%208billionideas.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className="text-violet-600 underline hover:text-violet-800 font-semibold transition-colors"
         >
-          Withdrawal Policy
+          Refund Policy
+        </a>
+        .
+      </>
+    )
+  },
+  {
+    question: "Do you have a safeguarding policy for the 8billionideas Online Academy?",
+    answer: (
+      <>
+        Yes, safeguarding and student wellbeing are a key priority across all Online Academy programmes. You can view our full safeguarding policy here:{' '}
+        <a
+          href="/Safeguarding%20Policy_%20Online%20Academy_8bill.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-violet-600 underline hover:text-violet-800 font-semibold transition-colors"
+        >
+          Safeguarding Policy
         </a>
         .
       </>
