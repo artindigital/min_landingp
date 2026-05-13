@@ -1,7 +1,11 @@
-import React, { useState } from 'react';
+import React, { useState, ReactNode } from 'react';
 import { Plus, Minus } from 'lucide-react';
-import { FaqItem } from '../types';
 import { motion, AnimatePresence } from 'framer-motion';
+
+interface FaqItem {
+  question: string;
+  answer: string | ReactNode;
+}
 
 const faqs: FaqItem[] = [
   {
@@ -10,15 +14,15 @@ const faqs: FaqItem[] = [
   },
   {
     question: "Does my child need to sit exams for the International GCSE?",
-    answer: "There are no exams with the Oxford AQA International GCSE Global Skills project. It is entirely coursework based and everything will be assessed by 8billionideas internally and Oxford AQA externally, via the MVA Exams Officer."
+    answer: "There are no exams with the Oxford AQA International GCSE Global Skills project. It is entirely coursework based and everything will be assessed by 8billionideas internally and Oxford AQA externally."
   },
   {
-    question: "How much time should they expect to spend?",
-    answer: "It depends on the pathway option you choose - we recommend around 3-4 hours per week for Option 1 , 1-2 hours for Option 2, and 2-3 hours for Option 3. It's fully self-paced, so students can power through on a free Saturday or take it slow during exam weeks : no live classes, no deadlines, just a rhythm that fits around your school and family life."
+    question: "How much time should students expect to spend on the programme each week?",
+    answer: "It depends on the pathway option you choose: we recommend around 1-2 hours a week for Option 1 (Academy only), 2-3 hours for Option 2 (International GCSE only) and 3-4 hours for Option 3 (Full Programme). It's fully self-paced, so students can power through on a free Saturday or take it slow during exam weeks! No fixed deadlines and a relaxed weekly check-in with our facilitator if they'd like to join."
   },
   {
     question: "How does the Online Academy and the International GCSE work day to day for my child?",
-    answer: "Students access all course materials through Canvas, the MVA learning platform. The curriculum is designed for flexibility, allowing students to work independently, complete tasks, and watch tutorials at their own pace. Each week, students attend a strutured lesson facilitated by 8billionideas. These sessions are vital for collaboration and real-time guidance.."
+    answer: "Students access all course materials through Canvas, the MVA learning platform. The curriculum is designed for flexibility, allowing students to work independently, complete tasks, and watch tutorials at their own pace. Each week, students attend a strutured lesson facilitated by 8billionideas. These sessions are vital for collaboration and real-time guidance."
   },
   {
     question: "What if a session is missed?",
@@ -26,15 +30,32 @@ const faqs: FaqItem[] = [
   },
   {
     question: "Can my child join the International GCSE course later in the year? ",
-    answer: 'Yes, students can join the programme later in the academic year, but there are important deadlines to consider regarding exam registration and fees: <br> Self-Paced Catch-up: As course content and tutorials are hosted on Canvas, late joiners can work through missed materials independently to catch up with the cohort. Registration Deadlines: To be entered for exams without penalty, students must be enrolled by February??? \n  Late Fees: Enrolments processed after January will incur a late entry fee, as determined by the exam board (Oxford AQA).?? \n Final Cut-off Date: For the current exam cycle, the final date to join is [Insert Date]. Beyond this point, students will be registered for the following year’s exam series to ensure they have sufficient time to cover the curriculum.?? It is not recommended that Year 13 studnets understaken this qualification, as well as students at certain points in the academic year who are in Year 10, 11 and 12.'
+    answer: 'Yes, students can join the programme up until December of the academic year. As all course content is hosted on Canvas, late joiners can catch up independently using previously released materials and tutorials.'
   },
   {
     question: "Is this included in the Minerva tuition?",
-    answer: "The 8billionideas Online Academy and InternationalGCSE are specially curated programmes, offered to MVA students through our partnership and  complement your child's existing MVA learning. As it's an optional enrichment rather than part of standard MVA tuition, it carries its own fee. Please refer to the pathway options above for full pricing."
+    answer: "The 8billionideas Online Academy and International GCSE are specially curated programmes, offered to MVA students through our partnership and  complement your child's existing MVA learning. As it's an optional enrichment rather than part of standard MVA tuition, it carries its own fee. Please refer to the pathway options above for full pricing."
+  },
+  {
+    question: "Is there a registration deadline for the OxfordAQA qualification?",
+    answer: 'Yes. To be registered for the Global Skills Project GCSE without penalty, students should be enrolled by February of their first academic year. Enrolments processed after February may incur a late entry fee set by OxfordAQA. The final registration cut-off for the current exam cycle is May of the student\'s presentation year (Year 2 of the GCSE programme). Beyond this point, students would be registered for the following academic year, in line with OxfordAQA deadlines. It is not recommended that Year 13 students under take this qualification, as well as students at certain points in the academic year who are in Year 10, 11 and 12.'
   },
   {
     question: "Is there a withdrawl policy?",
-    answer: "Once a student commits to undertaking the International GCSE: LINK to Withdrawal Policy doc."
+    answer: (
+      <>
+        Once a student commits to undertaking the International GCSE, please refer to our{' '}
+        <a
+          href="https://docs.google.com/document/d/1kgLiqWJgNSqbckdZCsj33uGBaiMzLSxhgq4abFBjjco/edit?usp=sharing"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-violet-600 underline hover:text-violet-800 font-semibold transition-colors"
+        >
+          Withdrawal Policy
+        </a>
+        .
+      </>
+    )
   },
   {
     question: "Can parents track progress?",
