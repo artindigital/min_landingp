@@ -7,7 +7,7 @@ const Logistics: React.FC = () => {
     {
       icon: <HelpCircle className="w-6 h-6" />,
       title: "What is it?",
-      desc: "Prime access to six accredited programmes per year and the opportunity to study for an IGCSE in Global Skills . Students pick the pathway that best suits their needs and work through high-energy modules at their own pace, supported by live bi-weekly check-ins.",
+      desc: "Prime access to six accredited programmes per year and the opportunity to study for an International GCSE in Global Skills . Students pick the pathway that best suits their needs and work through high-energy modules at their own pace, supported by live bi-weekly check-ins.",
       color: "text-[#40b4a6]",
       bg: "bg-[#40b4a6]/10",
       border: "border-[#40b4a6]/20"

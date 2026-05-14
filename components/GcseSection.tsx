@@ -18,7 +18,7 @@ const GcseSection: React.FC = () => {
 
             <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
               Prime access from September 2026 <span> </span>
-              <span className="italic text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-fuchsia-400">to the most important new IGCSE in a generation</span>
+              <span className="italic text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-fuchsia-400">to the most important new International GCSE in a generation</span>
             </h2>
 
             <p className="text-xl text-slate-300 font-medium leading-relaxed">

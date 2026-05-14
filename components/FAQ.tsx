@@ -38,7 +38,7 @@ const faqs: FaqItem[] = [
   },
   {
     question: "Is there a registration deadline for the OxfordAQA qualification?",
-    answer: 'Yes. To be registered for the Global Skills Project GCSE, students should be enrolled by February of their first academic year. The final registration cut-off for the current exam cycle is May of the student\'s presentation year (Year 2 of the GCSE programme). Beyond this point, students would be registered for the following academic year, in line with OxfordAQA deadlines. It is not recommended that Year 13 students under take this qualification, as well as students at certain points in the academic year who are in Year 10, 11 and 12.'
+    answer: 'There’s no strict enrolment deadline, students can join at any point in the year and work through the pre-recorded content at their own pace. Coursework is submitted at the end of the GCSE programme, so depending on when a student joins, they may complete within the standard two-year timeline or take additional time if needed. Due to the commitment required to complete the GCSE, we recommend students consider their capacity and whether they will be able to allocate the suggested amount of time.'
   },
   {
     question: "Is there a withdrawl policy?",
