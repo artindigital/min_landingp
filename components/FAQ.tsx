@@ -44,7 +44,7 @@ const faqs: FaqItem[] = [
     question: "Is there a withdrawl policy?",
     answer: (
       <>
-        Once a student commits to undertaking the International GCSE, please refer to our{' '}
+        Once a student commits to undertaking the online academy programme or International GCSE, please refer to our{' '}
         <a
           href="/Refund%20Policy_%208billionideas.pdf"
           target="_blank"
