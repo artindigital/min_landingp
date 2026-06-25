@@ -15,7 +15,7 @@ const Navigation: React.FC = () => {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b border-white/10 ${isScrolled
+      className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 border-b border-white/10 ${isScrolled
         ? 'bg-[#0C2F69] backdrop-blur-md shadow-sm py-3'
         : 'bg-[#0C2F69] backdrop-blur-sm py-5'
         }`}

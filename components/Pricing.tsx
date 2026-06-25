@@ -110,7 +110,7 @@ const Pricing: React.FC = () => {
             </a>
           </div>
 
-        </div>
+
       </div>
     </section>
   );

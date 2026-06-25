@@ -1,5 +1,5 @@
 import React from 'react';
-import { Check, Clock } from 'lucide-react';
+import { Check, Clock, ArrowRight } from 'lucide-react';
 
 // ─── Pathway data ─────────────────────────────────────────────────────────────
 const pathways = [
@@ -240,6 +240,44 @@ const PathwayOptions: React.FC = () => {
               </a>
             </div>
           ))}
+        </div>
+
+        <div className="mt-10 rounded-[2.5rem] bg-gradient-to-r from-emerald-600 to-teal-600 p-8 md:p-10 shadow-xl text-white">
+          <div className="relative overflow-hidden rounded-[2.5rem]">
+            <div className="absolute top-0 right-0 w-72 h-72 rounded-full bg-white/5 blur-3xl -translate-y-1/2 translate-x-1/2" />
+            <div className="absolute bottom-0 left-0 w-48 h-48 rounded-full bg-emerald-400/10 blur-2xl translate-y-1/2 -translate-x-1/4" />
+            <div className="relative z-10 flex flex-col md:flex-row items-center gap-8">
+              <div className="shrink-0 text-center">
+                <div className="w-28 h-28 rounded-3xl border border-white/20 bg-white/15 backdrop-blur-sm flex flex-col items-center justify-center">
+                  <span className="text-4xl font-serif font-bold leading-none">25%</span>
+                  <span className="text-sm font-bold uppercase tracking-wide opacity-90">OFF</span>
+                </div>
+              </div>
+              <div className="flex-1 text-center md:text-left">
+                <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/15 px-3 py-1 text-xs font-bold uppercase tracking-wider mb-3">
+                  👨‍👩‍👧‍👦 Family Offer
+                </div>
+                <h3 className="text-2xl md:text-3xl font-serif font-bold mb-3">Siblings Discount</h3>
+                <p className="max-w-xl text-emerald-100 leading-relaxed mb-4">
+                  Signing up 2 or more children? Use code <strong className="text-white">SIB25</strong> to save <strong className="text-white">25% off</strong> for each sibling. Make powerful learning more affordable for your whole family.
+                </p>
+                <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-semibold text-white/90">
+                  <span className="font-bold">Code:</span> SIB25
+                </div>
+              </div>
+              <div className="shrink-0">
+                <a
+                  href="https://8billionideas.typeform.com/to/l8AmmTBr"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 text-emerald-700 font-bold hover:bg-emerald-50 hover:-translate-y-0.5 hover:shadow-lg transition-all active:scale-95 group"
+                >
+                  Use SIB25
+                  <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
 
       </div>
