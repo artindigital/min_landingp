@@ -16,22 +16,22 @@ const WebinarBanner: React.FC = () => {
           {/* Date badge */}
           <div className="flex items-center gap-2 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full border border-white/30 shrink-0">
             <Calendar size={16} />
-            <span className="font-bold text-sm">July 10, 2026 — 6:00 PM BST</span>
+            <span className="font-bold text-sm">July 6th, 2026 — 9:00 AM BST</span>
           </div>
 
           {/* Main text */}
           <div className="flex flex-col">
             <span className="text-lg sm:text-xl font-bold leading-tight">
-              🎓 Join Our Free Webinar: <span className="italic">Discover the Future of Education</span>
+              🎓 Join Our Free Webinar: <span className="italic">Building Future-Ready Students</span>
             </span>
             <span className="text-white/80 text-sm font-medium mt-0.5">
-              Learn how the Critical Curriculum™ equips your child with real-world skills.
+              A Conversation with 8billionideas & Minerva Virtual Academy.
             </span>
           </div>
 
           {/* CTA */}
           <a
-            href="https://8billionideas.typeform.com/to/l8AmmTBr"
+            href="https://us02web.zoom.us/j/81884533602?pwd=9Im6baZOpYLPU3G7cpGFMrQQcumNbS.1"
             target="_blank"
             rel="noopener noreferrer"
             className="shrink-0 inline-flex items-center gap-2 px-6 py-2.5 bg-white text-orange-600 font-bold text-sm rounded-full hover:bg-orange-50 hover:shadow-lg hover:-translate-y-0.5 transition-all active:scale-95"
