@@ -31,7 +31,7 @@ const WebinarBanner: React.FC = () => {
 
           {/* CTA */}
           <a
-            href="https://us02web.zoom.us/j/81884533602?pwd=9Im6baZOpYLPU3G7cpGFMrQQcumNbS.1"
+            href="https://8billionideas.typeform.com/to/knubmpPK"
             target="_blank"
             rel="noopener noreferrer"
             className="shrink-0 inline-flex items-center gap-2 px-6 py-2.5 bg-white text-orange-600 font-bold text-sm rounded-full hover:bg-orange-50 hover:shadow-lg hover:-translate-y-0.5 transition-all active:scale-95"
