@@ -26,7 +26,7 @@ const Hero: React.FC = () => {
             </h1>
 
             <p className="text-lg md:text-xl text-slate-700 font-medium mb-4">
-              MVA partners with 8billionideas to bring the award-winning Critical Curriculum to our students. Enrol your child into a structured programme that builds real-world skills, confidence, and direction, while also giving them access to the International GCSE Global Skills Project.
+              MVA partners with 8billionideas to bring the International GCSE Global Skills Project and the award-winning Critical Curriculum to our students. Enrol your child into a structured programme that builds real-world skills, confidence, and direction.
             </p>
 
             <div>

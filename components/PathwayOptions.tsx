@@ -10,7 +10,7 @@ const pathways = [
     title: 'Option 1: 8billionideas Online Academy Only',
     subtitle: 'Ongoing Skills Development',
     description:
-      'Access to the 8billionideas Online Academy courses from 1st June 2026.',
+      'Immediate access to the 8billionideas Online Academy courses.',
     weeklyCommitment: 'Commitment of ~1–2 hrs / week',
     weeklyCommitmentClass: 'bg-emerald-50 text-emerald-700',
     price: '£295',
@@ -46,7 +46,7 @@ const pathways = [
     badge: 'Focused',
     badgeClass: 'bg-violet-100 text-violet-700',
     title: 'Option 2: International GCSE-Focused Pathway',
-    subtitle: 'Access to the full International GCSE qualification from September 2026.',
+    subtitle: 'Access to the full International GCSE qualification.',
     description: 'A more focused route into the qualification.',
     weeklyCommitment: 'Commitment of ~2-3 hrs / week',
     weeklyCommitmentClass: 'bg-violet-50 text-violet-700',
@@ -59,7 +59,7 @@ const pathways = [
     priceNoteClass: 'text-slate-500',
     priceDividerClass: 'border-slate-100',
     features: [
-      'From September: Full enrolment into the International GCSE Global Skills Projects',
+      'Enrolment into the International GCSE Global Skills Projects',
       'Access to 70+ International GCSE modules, Reflection Journal, and project work',
       'Opportunity to complete and gain the accredited qualification',
       'Access to 8billionideas Mentors',
@@ -86,7 +86,7 @@ const pathways = [
     title: 'Option 3: Full Experience',
     subtitle: 'Online Academy + International GCSE Pathway',
     description:
-      'Access to 8billionideas Online Academy courses from 1st June 2026, plus the International GCSE from September 2026.',
+      'Access to 8billionideas Online Academy courses, plus the International GCSE.',
     weeklyCommitment: 'Commitment of ~3-4 hrs / week',
     weeklyCommitmentClass: 'bg-white/15 text-blue-100',
     price: '£495',

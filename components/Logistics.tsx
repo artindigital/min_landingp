@@ -39,7 +39,7 @@ const Logistics: React.FC = () => {
     {
       icon: <Calendar className="w-6 h-6" />,
       title: "When does it start?",
-      desc: "Our first cohort begins in June 2026. Register your interest now to secure your child's place.",
+      desc: "Register your interest now and secure immediate access for your child.",
       color: "text-[#277ba6]",
       bg: "bg-[#277ba6]/10",
       border: "border-[#277ba6]/20"
