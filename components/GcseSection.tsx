@@ -58,8 +58,8 @@ const GcseSection: React.FC = () => {
                 <div className="w-12 h-12 bg-blue-500/20 text-blue-400 rounded-2xl flex items-center justify-center mb-6">
                   <Lightbulb size={24} />
                 </div>
-                <h4 className="text-xl font-bold mb-3">Applied Skills</h4>
-                <p className="text-slate-400">Reframes how applied capability, critical thinking and problem-solving are recognised.</p>
+                <h4 className="text-xl font-bold mb-3">UK Students</h4>
+                <p className="text-slate-400">UK students will be able to take the International GCSE without any issues and progress with confidence through a respected, globally recognised qualification.</p>
               </motion.div>
 
               <motion.div

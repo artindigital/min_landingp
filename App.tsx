@@ -18,7 +18,7 @@ import Footer from './components/Footer';
 const App: React.FC = () => {
   return (
     <div className="min-h-screen font-sans bg-slate-50 selection:bg-violet-200">
-      {/* <WebinarBanner /> */}
+      <WebinarBanner />
       <Navigation />
       <main>
         <Hero />
