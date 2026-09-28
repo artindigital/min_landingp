@@ -1,5 +1,4 @@
 import React from 'react';
-import WebinarBanner from './components/WebinarBanner';
 import Navigation from './components/Navigation';
 import Hero from './components/Hero';
 import HughMessage from './components/HughMessage';
@@ -18,7 +17,6 @@ import Footer from './components/Footer';
 const App: React.FC = () => {
   return (
     <div className="min-h-screen font-sans bg-slate-50 selection:bg-violet-200">
-      <WebinarBanner />
       <Navigation />
       <main>
         <Hero />

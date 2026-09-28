@@ -58,8 +58,17 @@ const GcseSection: React.FC = () => {
                 <div className="w-12 h-12 bg-blue-500/20 text-blue-400 rounded-2xl flex items-center justify-center mb-6">
                   <Lightbulb size={24} />
                 </div>
-                <h4 className="text-xl font-bold mb-3">UK Students</h4>
-                <p className="text-slate-400">UK students will be able to take the International GCSE without any issues and progress with confidence through a respected, globally recognised qualification.</p>
+                <h4 className="text-xl font-bold mb-4">Study route by location</h4>
+                <div className="space-y-4 text-sm">
+                  <div className="rounded-2xl border border-violet-400/30 bg-violet-500/10 p-3">
+                    <p className="text-[10px] uppercase tracking-[0.2em] text-violet-200 mb-1">Outside the UK</p>
+                    <p className="font-semibold text-white">OxfordAQA International GCSE Global Skills Project</p>
+                  </div>
+                  <div className="rounded-2xl border border-emerald-400/30 bg-emerald-500/10 p-3">
+                    <p className="text-[10px] uppercase tracking-[0.2em] text-emerald-200 mb-1">Inside the UK</p>
+                    <p className="font-semibold text-white">AQA Level 2 HPQ (GCSE equivalent)</p>
+                  </div>
+                </div>
               </motion.div>
 
               <motion.div
