@@ -22,7 +22,7 @@ const GcseSection: React.FC = () => {
             </h2>
 
             <p className="text-xl text-slate-300 font-medium leading-relaxed">
-              MVA students will be among the first globally to access the new International GCSE Global Skills Projects. A brand new GCSE that is designed to ensure that strong academic foundations are complemented by the real-world skills students increasingly need to thrive.
+              MVA students will be among the first globally to access the new International GCSE Global Skills Projects. A brand new GCSE that is designed to ensure that strong academic foundations are complemented by the real-world skills students increasingly need to thrive. Year 7 students will be able to complete a Foundation Course that will set them up for success in the International GCSE Global Skills Projects, which will be available to students in Year 8 and above. The International GCSE Global Skills Project is designed to be completed over a 12-24 month period, with students working on real-world projects that are assessed by industry experts.
             </p>
           </div>
 
