@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Sparkles, ArrowRight } from 'lucide-react';
+import { ArrowRight, CalendarDays } from 'lucide-react';
 
 const Hero: React.FC = () => {
   return (
@@ -22,22 +22,38 @@ const Hero: React.FC = () => {
 
 
             <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl leading-[1.1] text-slate-900 tracking-tight mb-6 font-bold">
-              Empowering the next generation of <span className="italic text-transparent bg-clip-text bg-gradient-to-r from-violet-600 via-fuchsia-500 to-rose-500">world-changers</span>
+              An International GCSE earned through two real projects
             </h1>
 
             <p className="text-lg md:text-xl text-slate-700 font-medium mb-4">
-              MVA partners with 8billionideas to bring the International GCSE Global Skills Project and the award-winning Critical Curriculum to our students. Enrol your child into a structured programme that builds real-world skills, confidence, and direction.
+              For Minerva Virtual Academy (MVA) students in Years 9 to 11. Two assessed projects, no exam papers and a full OxfordAQA International GCSE.
             </p>
 
-            <div>
+            <p className="text-base md:text-lg text-slate-600 mb-4">
+              Students in Years 7 and 8 don't need to wait. They can start now with the 8billionideas GCSE Foundation Course, which prepares them for the OxfordAQA International GCSE Global Skills Projects.
+            </p>
+
+            <p className="text-sm font-semibold text-slate-600 mb-6">
+              8billionideas is a teaching and learning partner for the International GCSE Global Skills Projects, developed by OxfordAQA.
+            </p>
+
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-2 mb-7 text-sm font-bold text-slate-700">
+              <span className="inline-flex items-center gap-2"><CalendarDays size={17} /> Next cohort starts: 11 January 2027</span>
+              <span>Apply by: 8 January 2027</span>
+            </div>
+
+            <div className="flex flex-wrap gap-3">
               <a
                 href="https://8billionideas.typeform.com/to/l8AmmTBr"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-[#0d2f69] text-white rounded-full font-bold text-lg hover:bg-[#0a2453] transition-all shadow-xl hover:shadow-blue-900/20 hover:-translate-y-1 group"
+                className="inline-flex items-center justify-center gap-3 px-7 py-4 bg-[#0d2f69] text-white rounded-full font-bold text-base hover:bg-[#0a2453] transition-all shadow-xl hover:shadow-blue-900/20 hover:-translate-y-1 group"
               >
-                Get Started Now
+                Enrol your child
                 <ArrowRight className="group-hover:translate-x-1 transition-transform" />
+              </a>
+              <a href="#pathways" className="inline-flex items-center justify-center px-7 py-4 border border-slate-300 text-slate-800 rounded-full font-bold text-base hover:bg-white transition-colors">
+                Compare the two pathways
               </a>
             </div>
           </motion.div>
@@ -52,7 +68,7 @@ const Hero: React.FC = () => {
             <div className="relative rounded-3xl overflow-hidden shadow-2xl" style={{ aspectRatio: '9/16', maxHeight: '640px' }}>
               <iframe
                 src="https://www.youtube.com/embed/GlrG-RKVlkQ?autoplay=1&loop=1&playlist=GlrG-RKVlkQ&controls=0&rel=0&modestbranding=1"
-                title="Minerva x 8billionideas"
+                title="Minerva Virtual Academy and 8billionideas"
                 allow="autoplay; encrypted-media"
                 allowFullScreen
                 className="absolute inset-0 w-full h-full border-0"
