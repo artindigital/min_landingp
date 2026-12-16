@@ -21,7 +21,6 @@ const faqs: FaqItem[] = [
     answer: (
       <>
         <p>The GCSE Foundation Course is £195 a year, paid in full when you enrol. The International GCSE is £395 a year: £195 when you enrol, then £200 30 days after your child's start date. Both are optional additions to your child's MVA studies, so they're priced separately from MVA tuition.</p>
-        <p className="mt-3">OxfordAQA also charges a separate fee for registering and awarding the qualification. The amount and payment timing are to be confirmed.</p>
         <p className="mt-3">If paying on time is ever tricky, contact <a className="text-teal-800 underline" href="mailto:onlineacademy@8billionideas.com">onlineacademy@8billionideas.com</a> and we'll find a way that works for your family. If a payment passes its due date, we'll send a friendly reminder. If it's still outstanding seven days later, we'll pause your child's access until it's settled.</p>
         <p className="mt-3">For refund details, read our <a className="text-teal-800 underline" href="/Refund%20Policy_%208billionideas.pdf" target="_blank" rel="noopener noreferrer">Refund Policy</a>.</p>
       </>
@@ -44,10 +43,6 @@ const faqs: FaqItem[] = [
     answer: "When your child joins, we ask how they learn best, including any additional needs, so we can plan their support from the start. Lessons include learning support such as glossaries, sentence starters and summary tables, plus extension tasks for students who want to stretch themselves."
   },
   {
-    question: "What happens if my child leaves MVA or stops after the first year?",
-    answer: "We're confirming with OxfordAQA whether a student who leaves MVA can still complete the qualification through MVA, and whether a student who stops after the first year receives a certificate. If your child moves to another school that is a registered OxfordAQA centre, their work can be transferred."
-  },
-  {
     question: "How do you keep students safe online?",
     answer: (
       <>
@@ -57,7 +52,7 @@ const faqs: FaqItem[] = [
   },
   {
     question: "Who do I contact if I have questions?",
-    answer: "Before or after you enrol, contact our team at onlineacademy@8billionideas.com. Once your child starts, you can also speak to their facilitator."
+    answer: "Before or after you enrol, contact our team at onlineacademy@8billionideas.com. Once your child starts, you can also speak to our facilitators."
   }
 ];
 
